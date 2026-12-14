@@ -6,7 +6,6 @@
 </p>
 
 <p align="center">
-  <a href="https://t.me/Shrek08"><img src="https://img.shields.io/badge/Telegram-Contact_me-2563EB?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Contact me on Telegram"></a>
   <a href="https://peakpulse-hl1w.onrender.com/"><img src="https://img.shields.io/badge/PeakPulse-Live_demo-111827?style=for-the-badge" alt="Open the PeakPulse demo"></a>
   <a href="https://lixo283.github.io/WebHive/"><img src="https://img.shields.io/badge/WebHive-Live_demo-111827?style=for-the-badge" alt="Open the WebHive demo"></a>
 </p>
