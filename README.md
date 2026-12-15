@@ -27,8 +27,6 @@
 
 <p align="center">
   <a href="https://lixo283.github.io/vladislav-portfolio/"><img src="./assets/portfolio.svg" alt="View my portfolio"></a>
-  &nbsp;
-  <a href="https://t.me/Shrek08"><img src="./assets/telegram.svg" alt="Message me on Telegram"></a>
 </p>
 
 <p align="center">
