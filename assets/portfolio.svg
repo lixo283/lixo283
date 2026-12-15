@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="40" viewBox="0 0 142 40" role="img" aria-label="Portfolio">
+<title>Portfolio</title>
+<rect width="142" height="40" rx="9" fill="#ff69aa"/><g stroke="#220f19" fill="none" stroke-width="1.5"><circle cx="21" cy="20" r="8.5"/><ellipse cx="21" cy="20" rx="3.8" ry="8.5"/><path d="M12.5 20h17"/><path d="M0 9L9 0M1 0H9V8" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(119 15)"/></g><text font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="bold" x="36" y="25" fill="#220f19">Portfolio</text>
+</svg>
