@@ -16,7 +16,6 @@
 
 <p align="center">
   I study web development and have been freelancing since 2024.<br>
-  I like carts that survive a refresh and menus that close with&nbsp;<kbd>Esc</kbd>.
 </p>
 
 <p align="center">
